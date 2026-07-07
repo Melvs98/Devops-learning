@@ -38,6 +38,7 @@ git push            # Push to remote
 git pull            # Pull from remote
 git branch          # List branches
 git checkout -b     # Create and switch branch
+git switch -c       # Create and switch branch
 git merge           # Merge branches
 ```
 
